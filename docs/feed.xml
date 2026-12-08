@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>重逢後，社死系統逼我追回前女友｜有聲書</title>
+    <link>https://ntcloudy.github.io/exsystem-podcast/</link>
+    <atom:link href="https://ntcloudy.github.io/exsystem-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <description>《重逢後，社死系統逼我追回前女友》有聲書。三年前沈硯舟狠心演了一場分手戲獨自扛下債務；三年後松菸重逢那秒，腦中突然綁定『真愛挽回系統』，逼高冷建築師當眾單膝下跪唸恥辱台詞、否則心臟驟停抹殺——而他不知道的是，只要距離十公尺內，前女友林知夏全都聽得到。</description>
+    <itunes:author>NTCloudy</itunes:author>
+    <itunes:owner><itunes:name>NTCloudy</itunes:name><itunes:email>robinhood126936@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    <itunes:category text="Fiction"><itunes:category text="Comedy Fiction"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>社死系統｜第一章　時隔三年，系統逼我對前女友單膝下跪</title>
+      <description>《重逢後，社死系統逼我追回前女友》第一卷「倒數三秒，求妳別走」　第一章　時隔三年，系統逼我對前女友單膝下跪。</description>
+      <enclosure url="https://ntcloudy.github.io/exsystem-podcast/audio/e001.mp3" length="7262444" type="audio/mpeg"/>
+      <guid isPermaLink="false">exsystem-e001.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:01:00 +0800</pubDate>
+      <itunes:duration>907</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    </item>
+    <item>
+      <title>社死系統｜第二章　偷工減料平地摔，前女友冷眼看我演</title>
+      <description>《重逢後，社死系統逼我追回前女友》第一卷「倒數三秒，求妳別走」　第二章　偷工減料平地摔，前女友冷眼看我演。</description>
+      <enclosure url="https://ntcloudy.github.io/exsystem-podcast/audio/e002.mp3" length="6977708" type="audio/mpeg"/>
+      <guid isPermaLink="false">exsystem-e002.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:02:00 +0800</pubDate>
+      <itunes:duration>872</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
