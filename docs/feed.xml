@@ -259,5 +259,18 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
     </item>
+    <item>
+      <title>社死系統｜第二十章　冰山初融的第一道縫隙</title>
+      <description>《重逢後，社死系統逼我追回前女友》第一卷「倒數三秒，求妳別走」　第二十章　冰山初融的第一道縫隙。</description>
+      <enclosure url="https://ntcloudy.github.io/exsystem-podcast/audio/e020.mp3" length="6180908" type="audio/mpeg"/>
+      <guid isPermaLink="false">exsystem-e020.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:20:00 +0800</pubDate>
+      <itunes:duration>772</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    </item>
   </channel>
 </rss>
