@@ -38,5 +38,44 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
     </item>
+    <item>
+      <title>社死系統｜第三章　簡報比心社死現場，前女友幫我解圍了？</title>
+      <description>《重逢後，社死系統逼我追回前女友》第一卷「倒數三秒，求妳別走」　第三章　簡報比心社死現場，前女友幫我解圍了？。</description>
+      <enclosure url="https://ntcloudy.github.io/exsystem-podcast/audio/e003.mp3" length="6573164" type="audio/mpeg"/>
+      <guid isPermaLink="false">exsystem-e003.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:03:00 +0800</pubDate>
+      <itunes:duration>821</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    </item>
+    <item>
+      <title>社死系統｜第四章　死寂無聲招財貓，原地播報彩虹屁</title>
+      <description>《重逢後，社死系統逼我追回前女友》第一卷「倒數三秒，求妳別走」　第四章　死寂無聲招財貓，原地播報彩虹屁。</description>
+      <enclosure url="https://ntcloudy.github.io/exsystem-podcast/audio/e004.mp3" length="7569068" type="audio/mpeg"/>
+      <guid isPermaLink="false">exsystem-e004.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:04:00 +0800</pubDate>
+      <itunes:duration>946</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    </item>
+    <item>
+      <title>社死系統｜第五章　躲進辦公室也逃不掉！限時一天支線任務</title>
+      <description>《重逢後，社死系統逼我追回前女友》第一卷「倒數三秒，求妳別走」　第五章　躲進辦公室也逃不掉！限時一天支線任務。</description>
+      <enclosure url="https://ntcloudy.github.io/exsystem-podcast/audio/e005.mp3" length="6994028" type="audio/mpeg"/>
+      <guid isPermaLink="false">exsystem-e005.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:05:00 +0800</pubDate>
+      <itunes:duration>874</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/exsystem-podcast/img/cover.jpg"/>
+    </item>
   </channel>
 </rss>
